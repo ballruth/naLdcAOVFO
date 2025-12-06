@@ -1,0 +1,15 @@
+import random
+
+def create_random_list(length):
+    return [random.randint(1, 100) for _ in range(length)]
+
+def find_min_max_sum(lst):
+    return min(lst), max(lst), sum(lst)
+
+random_list = create_random_list(10)
+min_num, max_num, total_sum = find_min_max_sum(random_list)
+
+print("Random list:", random_list)
+print("Min number:", min_num)
+print("Max number:", max_num)
+print("Total sum:", total_sum)
